@@ -1,1 +1,9 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/b3l8vQxo)
+## Mi informacion 
+        - Nombre = Marcos (Ariel)
+        - Apellido = Palo
+        - Legago = 2091240
+  
+  <img src="MiFoto.jpeg" width="200"/>
+
+Estudio Ingeniería en Sistemas en la facultad y trabajo como desarrollador.
+Soy fanático de los juegos desde chiquito. El día que vi a mi hermano jugar al Age of Empires II, sin siquiera saber qué era eso, marcó el inicio de años de vicio al gaming.
